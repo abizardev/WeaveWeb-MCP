@@ -1,0 +1,7 @@
+node_modules/
+profile/
+accounts.json
+session.json
+*.tmp
+.env
+.DS_Store
